@@ -6,7 +6,7 @@ Plataforma online do jogo **Acerte a Toupeira** (*Whac-a-Mole*), com cadastro e 
 
 **Site publicado:** https://prog-web-grupo04.vercel.app/ <br>
 **Parcial 1 - Vídeo no YouTube:** https://www.youtube.com/watch?v=xYdes7JchXw <br>
-**Parcial 2 - Vídeo no YouTube:** https://youtu.be/QOVDdj5rpsw
+**Parcial 2 - Vídeo no YouTube:** https://youtu.be/QOVDdj5rpsw <br>
 **Parcial 3 - Vídeo no Youtuve:** https://youtu.be/DcndUzn55V4
 
 ---
