@@ -5,8 +5,9 @@ Projeto Final de **Programação para a Web** (FT-UNICAMP, 2º semestre de 2026)
 Plataforma online do jogo **Acerte a Toupeira** (*Whac-a-Mole*), com cadastro e login de jogadores, partidas em duas modalidades (**Clássica** e **Explosiva**), histórico de partidas e ranking global.
 
 **Site publicado:** https://prog-web-grupo04.vercel.app/ <br>
-**Parcial 1 - vídeo no YouTube:** https://www.youtube.com/watch?v=xYdes7JchXw <br>
-**Parcial 2 - vídeo no YouTube:** https://youtu.be/QOVDdj5rpsw
+**Parcial 1 - Vídeo no YouTube:** https://www.youtube.com/watch?v=xYdes7JchXw <br>
+**Parcial 2 - Vídeo no YouTube:** https://youtu.be/QOVDdj5rpsw
+**Parcial 3 - Vídeo no Youtuve:** https://youtu.be/DcndUzn55V4
 
 ---
 
